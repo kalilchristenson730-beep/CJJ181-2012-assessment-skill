@@ -1,0 +1,5 @@
+{
+  "defect_code": "SG",
+  "section_loss_pct": "25",
+  "evidence": {"kind": "reviewed_measurement", "ref": "synthetic:fixture-01"}
+}

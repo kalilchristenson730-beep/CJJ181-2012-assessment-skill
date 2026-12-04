@@ -1,0 +1,12 @@
+{
+  "version": "cjj181-2012-8.2.4-sg-zw-v1",
+  "standard_ref": "CJJ 181-2012 table 8.2.4",
+  "metric": "section_loss_pct",
+  "interval": "(previous_upper, upper]",
+  "grades": [
+    {"grade": 1, "upper": "15", "scores": {"SG": "0.5", "ZW": "0.1"}},
+    {"grade": 2, "upper": "25", "scores": {"SG": "2", "ZW": "2"}},
+    {"grade": 3, "upper": "50", "scores": {"SG": "5", "ZW": "5"}},
+    {"grade": 4, "upper": "100", "scores": {"SG": "10", "ZW": "10"}}
+  ]
+}
